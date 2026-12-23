@@ -1,3 +1,5 @@
+package dev.t4s;
+
 import java.util.ArrayList;
 
 public record Customer(String name, ArrayList<Double> transactions) {

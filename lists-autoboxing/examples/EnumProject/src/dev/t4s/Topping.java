@@ -1,3 +1,5 @@
+package dev.t4s;
+
 public enum Topping {
 
     MUSTARD,

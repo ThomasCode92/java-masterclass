@@ -1,3 +1,5 @@
+package dev.t4s;
+
 import java.util.ArrayList;
 import java.util.Objects;
 

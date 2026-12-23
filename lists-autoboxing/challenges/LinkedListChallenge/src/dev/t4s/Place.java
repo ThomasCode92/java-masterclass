@@ -1,3 +1,5 @@
+package dev.t4s;
+
 public record Place(String name, int distance) {
 
     @Override
