@@ -29,4 +29,35 @@ public class Bank {
         System.out.printf("Customer (%s) wasn't found.%n", customerName);
         return null;
     }
+
+    public void addTransaction(String customerName, double transactionAmount) {
+        var customer = getCustomer(customerName);
+        if (customer != null) {
+            customer.transactions().add(transactionAmount);
+            System.out.printf("Transaction added for %s: %.2f%n", customerName, transactionAmount);
+        }
+    }
+
+    public void printStatement(String customerName) {
+        var customer = getCustomer(customerName);
+        if (customer == null) {
+            return;
+        }
+
+        System.out.println("-".repeat(30));
+        System.out.println("Customer Name: " + customer.name());
+        System.out.println("Transactions: ");
+        for (double d : customer.transactions()) {
+            System.out.printf("$%10.2f (%s)%n", d, d < 0 ? "debit" : "credit");
+        }
+
+    }
+
+    @Override
+    public String toString() {
+        return "Bank{" +
+                "name='" + name + '\'' +
+                ", customers=" + customers +
+                '}';
+    }
 }
