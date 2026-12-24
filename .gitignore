@@ -37,3 +37,5 @@ bin/
 
 ### Miscellaneous ###
 tmp/
+build/
+.secrets
